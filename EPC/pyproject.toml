@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epc-core"
+version = "0.1.0"
+description = "EPC evidence-calibrated vulnerability detection and source-line ranking"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = ["numpy==1.24.2", "scipy==1.15.3", "scikit-learn==1.2.1"]
+
+[project.optional-dependencies]
+neural = ["torch==1.13.1", "transformers==4.26.0", "tokenizers==0.13.2", "safetensors==0.3.1"]
+
+[project.scripts]
+epc = "epc.__main__:main"
+
+[tool.setuptools]
+packages = ["epc"]

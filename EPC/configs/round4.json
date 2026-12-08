@@ -1,0 +1,37 @@
+{
+  "seeds": [
+    20261122,
+    20261123,
+    20261124
+  ],
+  "source_field": "func_before",
+  "backbone": "UniXcoder-base / encoder-only",
+  "trainable_layers": 12,
+  "model_head": "MIL",
+  "dropout": false,
+  "encoder_lr": 2e-05,
+  "head_lr": 0.001,
+  "pair_weight": 0.25,
+  "line_weight": 0.1,
+  "window_content": 508,
+  "window_stride": 254,
+  "detection_window_cap": 16,
+  "detection_over_cap": "first15_plus_last",
+  "detection_source_models": [
+    "RAW_BASE",
+    "RAW_BASE",
+    "RAW_BASE"
+  ],
+  "native_probability_thresholds": [
+    0.4,
+    0.55,
+    0.4
+  ],
+  "calibration": "line_evidence",
+  "calibration_regularization": 16,
+  "final_threshold_logit": 0.125,
+  "localization_source_model": "RAW_LINE_20261122",
+  "localization_window_cap": null,
+  "localization_mode": "learned",
+  "weights_included": false
+}

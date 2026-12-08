@@ -1,0 +1,123 @@
+{
+  "extracted_definitions": [
+    {
+      "source": "scripts/egve_evidence_pair_model.py",
+      "target": "epc/model.py",
+      "SHA256": "ecdc46d5f79a76c5f5eacf83b30c39f5d3b655ba98b68e304f81159d641dc8f9",
+      "adaptation": "byte-identical"
+    },
+    {
+      "source": "scripts/egve_epc_line_auxiliary.py",
+      "name": "line_aux_loss",
+      "source_file_SHA256": "7aba66cf2491dc7adbf9d24c595a48ababfb57a43e741f4f8ef9e4c91926136c",
+      "definition_SHA256": "dfb00d45e5218a90caf07deb79a3de72e87ce469ae37911c942d6fb99791edab",
+      "AST_SHA256": "476712ed689edf794d67a07e81bcc56e8d5f65cd6fadf5bde4926fd55a0eb26b"
+    },
+    {
+      "source": "scripts/egve_epc_line_auxiliary.py",
+      "name": "effective_supervision_loss",
+      "source_file_SHA256": "7aba66cf2491dc7adbf9d24c595a48ababfb57a43e741f4f8ef9e4c91926136c",
+      "definition_SHA256": "5a8f22d97ff2d1c5160dbcd96be78aa8880b90064db00c519d4a2098fcdd7757",
+      "AST_SHA256": "ec1521a4ce052d484db8c0e1ada308e32d84e141d25ea4b6a2d488e3d33fba88"
+    },
+    {
+      "source": "scripts/egve_graph_audit.py",
+      "name": "C_TOKEN",
+      "source_file_SHA256": "a3398ee4860a71d36a3edf88c9920654ff74f08a6c3a44b86f0997990d826bce",
+      "definition_SHA256": "eb11bf06cc0dc779e39f66116ba8446781733e0301cb4ae9b64c581afe51e214",
+      "AST_SHA256": "d75bc5653ebd538eba3ab7c2a4505ec072fdbba29115c80ef6ea6a107c4ff80b"
+    },
+    {
+      "source": "scripts/egve_graph_audit.py",
+      "name": "COMMENTS",
+      "source_file_SHA256": "a3398ee4860a71d36a3edf88c9920654ff74f08a6c3a44b86f0997990d826bce",
+      "definition_SHA256": "ff7928c04faeff384e4f67f746ea30c44be5cb08f4315839c96af7ab013665d6",
+      "AST_SHA256": "45e85db19efb773d0d06b67fdff8b37221a5bb96ae4ca7a85b0e193d5fa72c4d"
+    },
+    {
+      "source": "scripts/egve_graph_audit.py",
+      "name": "uncomment",
+      "source_file_SHA256": "a3398ee4860a71d36a3edf88c9920654ff74f08a6c3a44b86f0997990d826bce",
+      "definition_SHA256": "1eb1907ab9082ad6b1c34e853271ea0e4a531f420604e4c703b619c351ee1a82",
+      "AST_SHA256": "4d9561c67e5b0d5b9078ec7a945975107df20d6d2c0e38289e10f2aa72c475df"
+    },
+    {
+      "source": "scripts/egve_graph_audit.py",
+      "name": "c_tokens",
+      "source_file_SHA256": "a3398ee4860a71d36a3edf88c9920654ff74f08a6c3a44b86f0997990d826bce",
+      "definition_SHA256": "455bb80cd18c6dac5532df1f2efc9a9a23b80a44e4e79175eec54b2082ca1da0",
+      "AST_SHA256": "ae9b55f01e5b405072a8aa04f0e89b92dc7b0b3988068a9ccdeedb7c3f9d28fe"
+    },
+    {
+      "source": "scripts/egve_epc.py",
+      "name": "official_token_map",
+      "source_file_SHA256": "54988d7784d9a0241019bbda94f022d8ddd1d97611bee58624fee510bf81e244",
+      "definition_SHA256": "3068d90db759c8eb3e2e9ae5e5d454e06078cdb13190d9bb47a6310a39c90d79",
+      "AST_SHA256": "c0e5d5a8ac64dbbf2c97111fbad69412c82ec15c5611a7e577617ce07e71b21a"
+    },
+    {
+      "source": "scripts/egve_epc_format_serial.py",
+      "name": "token_windows",
+      "source_file_SHA256": "c7e3c5bccd1d00eca31d0bb300f74978c351f125938bb53c911ac2e511bc3fbb",
+      "definition_SHA256": "e7b1fa7cccf665acd56e43982d7f7e04d08b3e5f46867e10336c56a872d67783",
+      "AST_SHA256": "9d5cb25d37a3a2474a6bb2c178a075afa3683512bba80095889d263c982a858c"
+    },
+    {
+      "source": "scripts/egve_epc_format_serial.py",
+      "name": "line_window_owners",
+      "source_file_SHA256": "c7e3c5bccd1d00eca31d0bb300f74978c351f125938bb53c911ac2e511bc3fbb",
+      "definition_SHA256": "f0c2679cfec7cfd1e94f9777831c054fea84c9557ce4f08389a716d608390f8d",
+      "AST_SHA256": "d320c6dee5a3accb2fd3dcc2ef26f792a059a58df757f7dedce9330b361e35a8"
+    },
+    {
+      "source": "scripts/egve_epc_format_serial.py",
+      "name": "ordered_lines",
+      "source_file_SHA256": "c7e3c5bccd1d00eca31d0bb300f74978c351f125938bb53c911ac2e511bc3fbb",
+      "definition_SHA256": "1496665644c4033fadab83edf76e4ea04e3ce95b76e1ba5367098f2e14fec540",
+      "AST_SHA256": "ba197f2c8c30e95fa43bffaaa094d264adf0b79ba230eca8f4c2a74c96696e81"
+    },
+    {
+      "source": "scripts/egve_epc_format_serial.py",
+      "name": "collapse_windows",
+      "source_file_SHA256": "c7e3c5bccd1d00eca31d0bb300f74978c351f125938bb53c911ac2e511bc3fbb",
+      "definition_SHA256": "3621f144d541ff9d1db9f577320ea01909ba821c90adb71ae4bb7f94a6a44ab9",
+      "AST_SHA256": "1b32e6a20798d161feda8edb1957702b75d033adfe890306e523904ec8026cdd"
+    },
+    {
+      "source": "scripts/egve_epc_24h.py",
+      "name": "aggregator_class",
+      "source_file_SHA256": "8c975c87af2e1b4f4239f16a8ff6f81ea9c49026708cacaedcc38513cabe46d1",
+      "definition_SHA256": "f142bb14de78a4915bb4bfb5a13755e1f37d7f7f51061b7aca005d4932195444",
+      "AST_SHA256": "4ce2f13a3c1bfde123a03fb4c1d91cdce5f6082725c9dabbb50099965ce82607"
+    }
+  ],
+  "round4_modules": [
+    {
+      "target": "epc/evidence.py",
+      "SHA256": "1d993b4229dbe4da5a2edbe219cddea0ae2f6f8fcfb262c78fd998de2d46565b",
+      "source_archive": "EPC_round4_F1_GPU1.zip",
+      "adaptation": "byte-identical module, filename only"
+    },
+    {
+      "target": "epc/calibration.py",
+      "SHA256": "b2e110508699d462814fb72e9be05803103a23fc2eba515187249bb9229b2ec2",
+      "source_archive": "EPC_round4_F1_GPU1.zip",
+      "adaptation": "byte-identical module, filename only"
+    },
+    {
+      "target": "epc/ranking.py",
+      "SHA256": "bf76b5b25dc06355fc2ccd9b6d955f0fbd70de6e4b50e25e1770882bd48555eb",
+      "source_archive": "EPC_round4_F1_GPU1.zip",
+      "adaptation": "byte-identical module, filename only"
+    }
+  ],
+  "adaptations": [
+    "New relative module layout and explicit local asset paths.",
+    "NativeWindows replaces global tokenizer and cuda literal with caller parameters; window/owner/order kernels unchanged.",
+    "code_lines resolves its two local helpers directly instead of through the original audit module.",
+    "Window summary/cap are separated from original filesystem orchestration; no model or ranking formula changed.",
+    "CLI, documentation and package metadata are new."
+  ],
+  "checkpoint_or_data_payloads_included": false,
+  "license_grant_added": false
+}
